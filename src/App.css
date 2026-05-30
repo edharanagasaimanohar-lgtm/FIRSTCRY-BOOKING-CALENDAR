@@ -1,0 +1,13 @@
+/* App Layout */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+}
+
+.main-content-viewport {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
